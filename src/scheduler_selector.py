@@ -18,7 +18,7 @@ class SchedulerSelector(io.ComfyNode):
                     options=comfy.samplers.KSampler.SCHEDULERS,
                 )
             ],
-            outputs=[io.Custom("SCHEDULER_NAME").Output(display_name="Scheduler")],
+            outputs=[io.Combo.Output(display_name="Scheduler", options=comfy.samplers.KSampler.SCHEDULERS)],
         )
 
     @override

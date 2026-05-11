@@ -18,7 +18,7 @@ class SamplerSelector(io.ComfyNode):
                     options=comfy.samplers.KSampler.SAMPLERS,
                 )
             ],
-            outputs=[io.Custom("SAMPLER_NAME").Output(display_name="Sampler")],
+            outputs=[io.Combo.Output(display_name="Sampler", options=comfy.samplers.KSampler.SAMPLERS)],
         )
 
     @override
